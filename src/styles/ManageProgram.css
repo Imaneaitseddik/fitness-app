@@ -1,0 +1,115 @@
+.manage-program {
+    background-color: white;
+    border-radius: 12px;
+    padding: var(--spacing-lg);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin: var(--spacing-lg);
+  }
+  
+  .manage-program h2 {
+    color: var(--accent-color);
+    margin-bottom: var(--spacing-md);
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+  
+  .add-category {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .add-category input {
+    flex: 1;
+    padding: var(--spacing-sm);
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .add-category button {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .add-category button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+  }
+  
+  .category-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  .category {
+    background-color: var(--background-color);
+    border-radius: 8px;
+    padding: var(--spacing-md);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .category h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .add-workout {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .add-workout select {
+    flex: 1;
+    padding: var(--spacing-sm);
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .add-workout button {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .add-workout button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+  }
+  
+  .workouts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  
+  .workout {
+    background-color: white;
+    border-radius: 8px;
+    padding: var(--spacing-sm);
+  }
+  
+  .workout p {
+    margin: 0;
+    font-size: 1rem;
+  }
+  
+  .workout .notes {
+    color: #666;
+    font-size: 0.9rem;
+  }

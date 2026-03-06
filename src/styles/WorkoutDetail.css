@@ -1,0 +1,79 @@
+.workout-detail {
+  background-color: white;
+  border-radius: 12px;
+  padding: var(--spacing-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.workout-detail h2 {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.workout-detail-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: var(--spacing-md);
+}
+
+.workout-detail p {
+  margin-bottom: var(--spacing-md);
+  line-height: 1.7;
+  color: var(--text-color);
+  font-size: 1.1rem;
+}
+
+.workout-notes {
+  width: 100%;
+  min-height: 100px;
+  padding: var(--spacing-sm);
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: var(--spacing-md);
+  resize: vertical; /* Allow vertical resizing */
+}
+
+.workout-detail-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.workout-detail-actions button {
+  flex: 1;
+  padding: var(--spacing-md);
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.workout-detail-actions button:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+
+.program-selection{
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+}
+.select-options{
+  width: 50%;
+  border: solid black 2px ;
+  border-radius: 10px;
+  margin-top: 0;
+}
